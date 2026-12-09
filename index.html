@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090912"><title>VEXA AI — ویرایشگر ویدیو</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#"><span class="brand-mark">V</span><span>VEXA <b>AI</b><small>استودیوی هوشمند ویدیو</small></span></a><span class="badge">نسخه آزمایشی</span></header>
+  <main>
+    <section class="intro"><p class="eyebrow">CREATE • EDIT • INSPIRE</p><h1>ایده‌ات رو تبدیل به <em>ویدیو کن.</em></h1><p>ویدیوت رو وارد کن، سبک دلخواهت رو انتخاب کن و ابزارهای ادیت رو امتحان کن.</p></section>
+    <section class="workspace">
+      <div class="preview-panel panel">
+        <div class="section-head"><div><span class="eyebrow">پیش‌نمایش</span><h2>فضای کار</h2></div><span class="live-dot">آماده</span></div>
+        <label class="upload-zone" id="dropZone"><input id="videoInput" type="file" accept="video/*" hidden><span class="upload-icon">＋</span><strong>ویدیو رو اینجا انتخاب کن</strong><small>برای انتخاب فایل از دستگاهت ضربه بزن</small><button class="btn btn-soft" type="button" id="chooseBtn">انتخاب ویدیو</button></label>
+        <div class="video-wrap" id="videoWrap" hidden><video id="video" playsinline controls></video><div class="video-overlay" id="videoHint">پیش‌نمایش ویدیوی تو</div></div>
+        <div class="transport"><button class="round-btn" id="playBtn" aria-label="پخش">▶</button><span id="timeLabel">00:00 / 00:00</span><span class="spacer"></span><label class="speed-label">سرعت <select id="speed"><option value="0.5">۰٫۵×</option><option value="1" selected>۱×</option><option value="1.5">۱٫۵×</option><option value="2">۲×</option></select></label></div>
+        <div class="timeline"><div class="timeline-title"><span>تایم‌لاین</span><small id="clipName">هنوز ویدیویی انتخاب نشده</small></div><input id="seek" type="range" min="0" max="100" value="0"></div>
+      </div>
+      <aside class="tools-column">
+        <section class="panel ai-panel"><div class="section-head"><div><span class="eyebrow">VEXA MAGIC</span><h2>دستیار AI</h2></div><span class="spark">✦</span></div><p>یک حال‌وهوا انتخاب کن تا یک ترکیب اولیه از تنظیمات بهت پیشنهاد بدم.</p><label class="field-label" for="mood">سبک ادیت</label><select id="mood" class="full-select"><option value="cinematic">سینمایی</option><option value="vibrant">شاد و پرانرژی</option><option value="soft">نرم و مینیمال</option><option value="mono">سیاه‌وسفید</option></select><button class="btn btn-primary full" id="autoBtn">✦ پیشنهاد ادیت خودکار</button><p class="hint" id="aiMessage">این نسخه، پیشنهادهای نمایشی را روی پیش‌نمایش اعمال می‌کند؛ هنوز از مدل هوش مصنوعی آنلاین استفاده نمی‌کند.</p></section>
+        <section class="panel"><div class="section-head"><div><span class="eyebrow">MANUAL CONTROL</span><h2>تنظیم تصویر</h2></div></div>
+          <div class="control"><div><label for="brightness">روشنایی</label><output id="brightnessVal">100%</output></div><input id="brightness" type="range" min="50" max="150" value="100"></div>
+          <div class="control"><div><label for="contrast">کنتراست</label><output id="contrastVal">100%</output></div><input id="contrast" type="range" min="50" max="150" value="100"></div>
+          <div class="control"><div><label for="saturation">اشباع رنگ</label><output id="saturationVal">100%</output></div><input id="saturation" type="range" min="0" max="200" value="100"></div>
+          <button class="btn btn-soft full" id="resetBtn">بازنشانی تنظیمات</button>
+        </section>
+      </aside>
+    </section>
+    <section class="bottom-note"><span>✦</span><div><b>قدم بعدی VEXA</b><p>در نسخه‌های بعدی می‌توانیم برش دقیق، زیرنویس خودکار، افکت‌ها و خروجی گرفتن از ویدیو را اضافه کنیم.</p></div></section>
+  </main>
+  <footer>ساخته‌شده با علاقه برای خلاقیت بیشتر · VEXA AI</footer>
+  <script src="app.js"></script>
+</body></html>
